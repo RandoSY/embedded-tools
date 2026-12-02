@@ -4,6 +4,10 @@ Embedded Tools is the canonical home for reusable development infrastructure tha
 
 These are enabling tools rather than standalone curriculum branches. A tool belongs here when it serves multiple projects or makes low-cost hardware substantially easier to inspect, program, or reuse.
 
+## Explore Project Atlas
+
+[Embedded measurement and virtual instrument exhibits](https://randosy.github.io/project-atlas/atlas/instruments/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Project families
 
 ### debugWIRE LIGHTENING
